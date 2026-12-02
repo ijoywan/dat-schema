@@ -5741,7 +5741,7 @@ type PassiveSkills {
   _: i32
   _: i32
   VariantType: PassiveSkillVariantTypes
-  _: i32
+  MapLevelRequired: i32
   QuestFlag: QuestFlags
   Requirement: ClientStrings
 }
